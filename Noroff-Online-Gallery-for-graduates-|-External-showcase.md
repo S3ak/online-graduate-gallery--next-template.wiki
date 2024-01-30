@@ -1,6 +1,6 @@
 ### Executive Summary
 
-![Logo of hackathon. laptop with bolt above](https://imgur.com/a/zOBd4AT)
+![Logo of hackathon. laptop with bolt above](https://i.imgur.com/45TY4VV.png)
 
 This document outlines the revised brief for an upcoming hackathon aimed at vocational students in Norway. The primary objective is to pivot the focus towards fostering experience in working with cross-functional teams. Students from various disciplines will collaborate to create a responsive marketing website with integrated analytics. The emphasis is on the process and collaboration rather than the final product, allowing students to continue improving their websites post-hackathon.
 
