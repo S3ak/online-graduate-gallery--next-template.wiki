@@ -52,15 +52,19 @@ Students will form cross-functional teams, combining their skills in development
 **Prizes:**
 - Recognition for the team that demonstrates the most effective collaboration and innovative design.
 
-**Resources:**
-- Development tools (e.g., HTML/CSS, JavaScript).
-- Design and analytics tools.
-
 **Learning Outcomes:**
 - Practical application of development, design, and marketing skills in a team environment.
 - Experience in cross-functional collaboration and project management.
 - Insight into integrating analytics into website design.
 
+**Resources:**
+- Development tools (e.g., HTML/CSS, JavaScript).
+- Design and analytics tools.
+
+
+**Deliverables**
+- A link to the production-responsive website
+- A High Fidelity Wireframe of the website
 
 **Important Dates:**
 - Hackathon: 8th/9th
