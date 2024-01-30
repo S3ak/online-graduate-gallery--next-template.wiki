@@ -4,7 +4,7 @@
 
 This document outlines the revised brief for an upcoming hackathon aimed at vocational students in Norway. The primary objective is to pivot the focus towards fostering experience in working with cross-functional teams. Students from various disciplines will collaborate to create a responsive marketing website with integrated analytics. The emphasis is on the process and collaboration rather than the final product, allowing students to continue improving their websites post-hackathon.
 
-Out of six groups, one website will be selected by all hackathon participants for further collective enhancement before Easter. This event will also include interaction with industry experts and culminate in an exhibition at the Oslo Campus, showcasing student artworks and portfolios to potential employers. The hackathon is scheduled to start next week on Thursday at 09:30 and conclude on Friday at 16:00.
+Out of six groups, one website will be selected by all hackathon participants for further collective enhancement before Easter. This event will also include interaction with industry experts and culminate in an exhibition at the Oslo Campus, showcasing student artworks and portfolios to potential employers.
 
 ---
 
