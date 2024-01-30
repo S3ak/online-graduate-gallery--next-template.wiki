@@ -6,8 +6,6 @@ This document outlines the revised brief for an upcoming hackathon aimed at voca
 
 Out of six groups, one website will be selected by all hackathon participants for further collective enhancement before Easter. This event will also include interaction with industry experts and culminate in an exhibition at the Oslo Campus, showcasing student artworks and portfolios to potential employers. The hackathon is scheduled to start next week on Thursday at 09:30 and conclude on Friday at 16:00.
 
-This initiative aligns with the pedagogical practices in Norway for vocational students, aiming to develop practical skills, teamwork, and industry engagement.
-
 ---
 
 ### Brief
