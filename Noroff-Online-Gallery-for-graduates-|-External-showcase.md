@@ -14,9 +14,9 @@ Out of six groups, one website will be selected by all hackathon participants fo
 To enable students to gain hands-on experience working with cross-functional teams, focusing on creating a responsive marketing website with analytics. The students will be challenged to explain how and what they are doing step by step. This is an exercise in a student's core skills to teach team members how to work with the student.
 
 **Duration:**
-2 days (08/02 - 09/02)
-Thursday: 09:30 - 15:00
-Friday: 12:00 - 15:00
+- 2 days (08/02 - 09/02)
+- Thursday: 09:30 - 15:00
+- Friday: 12:00 - 15:00
 
 *These are core working hours for all participants to be present on campus to receive instruction and collaborate/ and co-pair with team members.*
 
