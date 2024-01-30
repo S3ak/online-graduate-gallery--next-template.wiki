@@ -1,5 +1,7 @@
 ### Executive Summary
 
+![Logo of hackathon. laptop with bolt above](https://files.oaiusercontent.com/file-wHbhF0jJpVMVAq0bw7l8f8Qi?se=2024-01-30T15%3A09%3A26Z&sp=r&sv=2021-08-06&sr=b&rscc=max-age%3D31536000%2C%20immutable&rscd=attachment%3B%20filename%3Dfc49998a-1b88-4b7f-bb50-e2fe43ddf80d.webp&sig=vLTWZIlcyZvy3ad5qCrCuX9k7QG3XRFKC5nvZB7ngrk%3D)
+
 This document outlines the revised brief for an upcoming hackathon aimed at vocational students in Norway. The primary objective is to pivot the focus towards fostering experience in working with cross-functional teams. Students from various disciplines will collaborate to create a responsive marketing website with integrated analytics. The emphasis is on the process and collaboration rather than the final product, allowing students to continue improving their websites post-hackathon.
 
 Out of six groups, one website will be selected by all hackathon participants for further collective enhancement before Easter. This event will also include interaction with industry experts and culminate in an exhibition at the Oslo Campus, showcasing student artworks and portfolios to potential employers. The hackathon is scheduled to start next week on Thursday at 09:30 and conclude on Friday at 16:00.
