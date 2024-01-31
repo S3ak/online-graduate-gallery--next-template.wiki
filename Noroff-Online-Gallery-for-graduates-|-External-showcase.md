@@ -26,9 +26,7 @@ To enable students to gain hands-on experience working with cross-functional tea
 - Provide a platform for ongoing project development post-hackathon.
 
 **Teams:**
-- Development Team: Focuses on coding and integrating analytics into the website.
-- Design Team: Works on website aesthetics and user experience.
-- Marketing Team: Assists in aligning the website with marketing strategies.
+Team composition will be made up for devs and designers.
 
 **Brief:**
 Students will form cross-functional teams, combining their skills in development, design, and marketing to create a responsive website. The primary focus is not on the perfection of the final product but on the process of collaboration and learning. This approach allows students to gain real-world experience in working within diverse teams and to continue refining their projects after the hackathon.
