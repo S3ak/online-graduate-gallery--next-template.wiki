@@ -58,6 +58,7 @@ Students will form cross-functional teams, combining their skills in development
 **Resources:**
 - Development tools (e.g., HTML/CSS, JavaScript).
 - Design and analytics tools.
+- [Last years showcase](https://readymag.website/u1263931641/4296007/)
 
 
 **Deliverables**
@@ -68,6 +69,8 @@ Students will form cross-functional teams, combining their skills in development
 - Hackathon: 8th/9th
 - Post-hackathon development: Until Easter
 - Exhibition at Oslo Campus: Post-Easter
+
+
 
 ---
 
